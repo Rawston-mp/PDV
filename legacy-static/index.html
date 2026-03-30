@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel PDV - Prototipo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">AlegrePdv - Gestão Comercial</div>
+      <nav class="quick-menu" aria-label="Menu rapido superior">
+        <button>VENDAS</button>
+        <button>ESTOQUE</button>
+        <button>COMPRAS</button>
+        <button>FISCAL</button>
+        <button>USUARIOS</button>
+      </nav>
+      <div class="status-actions">
+        <button class="ghost">ABERTURA DE CHAMADO</button>
+        <button class="ghost">TROCAR USUARIO</button>
+      </div>
+    </header>
+
+    <main class="dashboard" aria-label="Painel principal">
+      <section class="tile tile-sale giant" data-label="EFETUAR VENDA">
+        <span class="icon">POS</span>
+        <h1>EFETUAR VENDA</h1>
+      </section>
+
+      <section class="tiles-grid">
+        <button class="tile c1">CLIENTES</button>
+        <button class="tile c2">PRODUTOS</button>
+        <button class="tile c3">CAIXA</button>
+        <button class="tile c4">PRE-VENDAS</button>
+        <button class="tile c5">VENDAS</button>
+        <button class="tile c6">DEVOLUCAO</button>
+
+        <button class="tile c7">ENTRADA XML</button>
+        <button class="tile c8">BUSCAR XML</button>
+        <button class="tile c9">ETIQUETAS</button>
+        <button class="tile c10">COMISSOES</button>
+        <button class="tile c11">PAGAR</button>
+        <button class="tile c12">RECEBER</button>
+
+        <button class="tile c13">NOTA FISCAL</button>
+        <button class="tile c14">ESTOQUE</button>
+        <button class="tile c15">PRECOS</button>
+        <button class="tile c16">COMPRAS</button>
+        <button class="tile c17">ENTREGAS</button>
+        <button class="tile c18">FORNECEDORES</button>
+      </section>
+
+      <section class="tile tile-campaign" data-label="Campanhas e mensagens">
+        <h2>Campanhas de mensagens</h2>
+        <p>Envie clientes, engaje e comunique.</p>
+      </section>
+
+      <section class="tile tile-catalog" data-label="Catalogo online">
+        <h2>Configure seu catalogo online</h2>
+        <p>Vitrine digital para acelerar suas vendas.</p>
+      </section>
+    </main>
+
+    <footer class="statusbar">
+      <span id="dateField">--/--/----</span>
+      <span id="timeField">--:--:--</span>
+      <span>USUARIO: ADMIN</span>
+      <span>TERMINAL: PDV-01</span>
+      <span>SITUACAO: ONLINE</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
